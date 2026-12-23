@@ -1,9 +1,5 @@
-<h1 align="center">🌐 Meu Portfólio Pessoal</h1>
-
-<p align="center">
-  Bem-vindo ao repositório do meu portfólio!<br/>
-  Aqui mostro meus projetos, minhas habilidades e um pouco sobre minha trajetória como desenvolvedor Front-End.
-</p>
+Bem-vindo ao repositório do meu portfólio!<br/>
+Aqui mostro meus projetos, minhas habilidades e um pouco sobre minha trajetória como desenvolvedor Front-End.
 
 ---
 
@@ -12,10 +8,10 @@
 Este é o meu **site portfólio**, desenvolvido com foco em **design moderno, responsividade** e **boa experiência de usuário (UI/UX)**.
 
 Nele você encontra:
-- 🧑‍💻 Meus projetos pessoais e profissionais
-- 🎨 Meu processo de design (feito no Figma)
-- 💬 Meus contatos e redes sociais
-- 🌗 Modo claro/escuro
+- Meus projetos pessoais e profissionais
+- Meu processo de design (feito no Figma)
+- Meus contatos e redes sociais
+- Modo claro/escuro
 
 ---
 
@@ -33,7 +29,6 @@ Nele você encontra:
 
 > **Exemplo:**  
 > ![Screenshot do portfólio](https://github.com/user-attachments/assets/879ee1ea-60b1-4f9b-8fe8-906f9085e18a)
-)
 
 ---
 
@@ -63,5 +58,3 @@ Nele você encontra:
 <p align="center">
   Feito com ❤️ por <strong>Lucas Zorzete (LZReis)</strong>
 </p>
-
- 
