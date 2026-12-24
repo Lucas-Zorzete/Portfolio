@@ -237,9 +237,25 @@ main {
 }
 
 .box-introduction .skills {
-    display: flex;
-    gap: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    gap: clamp(16px, 5vw, 30px);
     margin-top: 60px;
+}
+
+.box-introduction .skills img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+/* O logo do Flask é preto: fica branco no tema escuro */
+.icon-flask {
+    filter: invert(1);
+}
+
+body.lightTheme .icon-flask {
+    filter: none;
 }
 
 .skills img {
@@ -445,7 +461,7 @@ main {
     padding: 0 8%;
     margin-top: 100px;
     cursor: default;
-}
+}   
 
 .box-info-about p {
     color: rgb(165, 165, 165);

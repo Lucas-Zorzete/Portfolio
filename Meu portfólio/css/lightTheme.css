@@ -128,6 +128,9 @@ body.lightTheme .btn-project button:hover {
 body.lightTheme .btn-project button {
     background-color: #313131
 }
+body.lightTheme .btn-project .inactive {
+    background-color: #919191   
+}
 
 body.lightTheme .box-info-about p {
     color: rgb(68, 68, 68);
